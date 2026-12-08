@@ -3,7 +3,7 @@ export const environment = {
   production: false,
 
   // BFF
-  apiUrl: 'https://45owu90zfg.execute-api.us-east-1.amazonaws.com',
+  apiUrl: 'https://msfoy65xkj.execute-api.us-east-1.amazonaws.com',
 
   azure: {
 
